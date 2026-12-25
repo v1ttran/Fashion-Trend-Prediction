@@ -1,0 +1,159 @@
+trend,source_id,strength,note
+Statement skirts,www_ss27,1.0,"Volume, drape and tiers"
+Statement skirts,www2_ss27,1.0,Pleats and prints
+Statement skirts,w_ss27,1.0,Prada's all-skirt show
+Statement skirts,faces_ss27,1.0,Bubble and fan hems
+Statement skirts,pham_ss27,1.0,Skirts in nearly 3 in 10 looks
+Statement skirts,ess_ss27,1.0,Named trend
+Statement skirts,fu_fw27,0.5,Skirts among key items
+Statement skirts,www_ss26,1.0,Puff skirts
+Statement skirts,w_ss26,0.5,Feathered and wide-hip skirts
+Statement skirts,www_fw26,0.5,Satin and column skirts
+Statement skirts,cov_fw26,0.5,Tutu skirts with trains
+Bra tops,www2_ss27,1.0,Named trend
+Bra tops,www_ss27,0.5,Bralette layering
+Bra tops,w_ss27,1.0,Bras as tops
+Bra tops,faces_ss27,1.0,Bralettes and bandeaus
+Bra tops,ess_ss27,1.0,Tiny tops
+Bra tops,www_ss26,1.0,Underwear as outerwear
+Bra tops,w_ss26,0.5,Leather bustier
+Plaid and checks,www2_ss27,1.0,Named trend
+Plaid and checks,w_ss27,1.0,Houndstooth and picnic check
+Plaid and checks,pham_ss27,0.5,Checks up on last season
+Plaid and checks,fu_fw27,1.0,Checks from several forecasters
+Plaid and checks,cov_fw26,1.0,Tartan and mixed checks
+Plaid and checks,www_fw26,0.5,Checked wool suit
+Plaid and checks,www_ss26,0.5,Checked tailoring
+Sheer layers,faces_ss27,1.0,Sheer organza
+Sheer layers,ess_ss27,1.0,Sheer skirts
+Sheer layers,pham_ss27,1.0,Sheer lightweight layers
+Sheer layers,www_ss27,0.5,Gauzy chiffon
+Sheer layers,lof_ss27,0.5,Sheer chiffon
+Sheer layers,www_fw26,1.0,Translucent layering
+Sheer layers,www_ss26,0.5,Sheer fabrics
+Sheer layers,cov_fw26,0.5,Translucent organza
+Beading and embellishment,w_ss27,1.0,Baroque beading
+Beading and embellishment,faces_ss27,1.0,3D beadwork and sequins
+Beading and embellishment,lof_ss27,1.0,Embellished layers
+Beading and embellishment,www_ss27,0.5,Bejewelled pieces
+Beading and embellishment,fu_fw27,0.5,Gold-thread and sequin embroidery
+Beading and embellishment,www_fw26,1.0,Embroidered heirlooms
+Beading and embellishment,cov_fw26,0.5,Sequin scales
+Beading and embellishment,w_ss26,1.0,Beads and sequins
+Beading and embellishment,www_ss26,0.5,Sequin and beaded pieces
+Gold and metallics,www2_ss27,1.0,Named trend
+Gold and metallics,w_ss27,1.0,Gilded looks
+Gold and metallics,lof2_ss27,0.5,Gold and silver accents
+Gold and metallics,pham_ss27,0.5,Gold and silver satin
+Gold and metallics,faces_ss27,0.5,Gold textures
+Gold and metallics,fu_fw27,0.5,Copper-bronze and lame
+Gold and metallics,www_ss26,0.5,Metallic sheens
+Purple,lof_ss27,1.0,Purple across collections
+Purple,pham_ss27,0.5,Lilac to royal purple
+Purple,faces_ss27,0.5,Purple vinyl jacket
+Purple,fu_fw27,1.0,"Lilac, violet, plum and aubergine"
+Purple,www_fw26,1.0,Named trend
+Purple,cov_fw26,0.5,Purple skirt suit
+Purple,www_ss26,0.5,Lilac accents
+Olive and moss green,www_ss27,1.0,"Olive, moss and khaki"
+Olive and moss green,ess_ss27,1.0,Olive as a neutral
+Olive and moss green,lof2_ss27,0.5,Fresh greens
+Olive and moss green,faces_ss27,0.5,Olive vinyl dress
+Olive and moss green,wgsn_27,1.0,Meadowland Green
+Olive and moss green,fu_fw27,1.0,Deep Green and moss
+Olive and moss green,www_ss26,0.5,Chartreuse
+Olive and moss green,w_ss26,0.5,Greens
+"Blue: ice, aqua, cobalt",faces_ss27,1.0,Ice blue
+"Blue: ice, aqua, cobalt",lof2_ss27,0.5,Baby blue
+"Blue: ice, aqua, cobalt",pham_ss27,0.5,Cobalt blocks
+"Blue: ice, aqua, cobalt",wgsn_27,1.0,Luminous Blue
+"Blue: ice, aqua, cobalt",pantone_27,1.0,Aqua Splash
+"Blue: ice, aqua, cobalt",fu_fw27,1.0,Luminous Blue
+"Blue: ice, aqua, cobalt",www_ss26,0.5,Cobalt
+"Blue: ice, aqua, cobalt",w_ss26,0.5,Primary hues
+Candyfloss pink,www_ss27,1.0,Named trend
+Candyfloss pink,lof2_ss27,0.5,Salmon pink
+Candyfloss pink,w_ss27,0.5,Pink satin suit
+Candyfloss pink,wgsn_27,1.0,Pop Pink
+Candyfloss pink,fu_fw27,0.5,Dusty pink
+Candyfloss pink,www_ss26,0.5,Baby to bubblegum pinks
+Glossy vinyl and plastic,www_ss27,1.0,Glossy raincoats
+Glossy vinyl and plastic,w_ss27,1.0,Plastic skirts and trenches
+Glossy vinyl and plastic,faces_ss27,1.0,High-gloss vinyl
+Glossy vinyl and plastic,fu_fw27,0.5,Patent boots and coatings
+Glossy vinyl and plastic,www_ss26,0.5,PVC and vinyl sets
+Glossy vinyl and plastic,www_fw26,0.5,Clear PVC
+Fringe and tassels,www_ss27,1.0,Fringe and raw macrame
+Fringe and tassels,pham_ss27,1.0,Tasselled dresses
+Fringe and tassels,w_ss27,0.5,Sequin fringe
+Fringe and tassels,www_ss26,1.0,Named trend
+Fringe and tassels,cov_fw26,0.5,Fringe texture
+Clashing prints,w_ss27,1.0,Florals with plaid
+Clashing prints,www_ss27,0.5,Print mixing
+Clashing prints,lof_ss27,0.5,Playful clashes
+Clashing prints,fu_fw27,0.5,Four checks in one garment
+Clashing prints,www_ss26,0.5,Costume-like prints
+Clashing prints,cov_fw26,0.5,Mixed checks
+Animal print,www2_ss27,1.0,Layered animal prints
+Animal print,faces_ss27,1.0,Animal-effect bags
+Animal print,fu_fw27,0.5,Leopard and animalier
+Animal print,www_fw26,0.5,Faux-fur prints
+Satin by day,pham_ss27,1.0,About 1 look in 5
+Satin by day,www_ss27,0.5,Satin evening jackets
+Satin by day,www2_ss27,0.5,Satin bralettes
+Satin by day,w_ss27,0.5,Satin suit
+Satin by day,fu_fw27,1.0,Satin from three forecasters
+Satin by day,www_fw26,0.5,Satin lapels and skirts
+Satin by day,www_ss26,0.5,Silk-satin pieces
+Polished leather,www_ss27,1.0,Leather blazers and coats
+Polished leather,fu_fw27,0.5,Leather colour forecast
+Polished leather,www_ss26,0.5,Leather bodices
+Polished leather,w_ss26,0.5,Woven leather
+Soft tailoring and skirt suits,faces_ss27,1.0,Soft shoulders and gilets
+Soft tailoring and skirt suits,www_ss27,0.5,Evening jackets
+Soft tailoring and skirt suits,w_ss27,0.5,Checked skirt suit
+Soft tailoring and skirt suits,fu_fw27,1.0,Power dressing
+Soft tailoring and skirt suits,www_ss26,1.0,Skirt suits
+Soft tailoring and skirt suits,w_ss26,1.0,Working-girl shoulders
+Soft tailoring and skirt suits,www_fw26,1.0,Skirt suits
+Soft tailoring and skirt suits,cov_fw26,1.0,Skirt suits
+Florals and botanicals,faces_ss27,1.0,Pop-art and dark botanicals
+Florals and botanicals,pham_ss27,0.5,Florals up on last season
+Florals and botanicals,www_ss27,0.5,Soft florals
+Florals and botanicals,w_ss27,0.5,Beaded florals
+Florals and botanicals,fu_fw27,0.5,Florals with leopard
+Florals and botanicals,cov_fw26,1.0,Oversized flowers
+Florals and botanicals,www_ss26,0.5,60s florals
+Dressy denim,faces_ss27,1.0,Lace and embroidery on denim
+Dressy denim,pham_ss27,1.0,Matching denim sets
+Dressy denim,fu_fw27,0.5,Embroidered denim
+Bold brights,faces_ss27,1.0,Vivid orange
+Bold brights,pham_ss27,1.0,Head-to-toe colour
+Bold brights,lof2_ss27,0.5,"Yellow, red and blue"
+Bold brights,wgsn_27,1.0,Energy Orange
+Bold brights,fu_fw27,0.5,Bright accents
+Bold brights,www_ss26,1.0,Primary tones
+Bold brights,w_ss26,1.0,Primary hues
+Pastels,lof_ss27,1.0,Soft palette
+Pastels,www_ss27,0.5,Pastel skirts
+Pastels,fu_fw27,0.5,Cozy pastels
+Pastels,www_ss26,0.5,Ice-cream shades
+Long maxi hemlines,www_ss27,1.0,Floor-length pieces
+Long maxi hemlines,pham_ss27,0.5,Long floating skirts
+Undone and crumpled,w_ss27,1.0,Wrinkled and unfastened
+Preppy outdoor,www_ss27,0.5,All-weather country jackets
+Preppy outdoor,fu_fw27,0.5,Technical outerwear
+Preppy outdoor,www_ss26,1.0,Rugby tops and polos
+2010s going-out looks,w_ss27,0.5,Party dresses
+Feathers and birds,www_ss26,0.5,Feather trims
+Feathers and birds,w_ss26,0.5,Feathered skirts
+Culottes,lof_ss27,1.0,Named the season's bottom
+Hip chains and low belts,faces_ss27,0.5,Low-slung wide belts
+Hip chains and low belts,fu_fw27,0.5,Belts low on hips
+Hip chains and low belts,www_ss26,0.5,Chain belts
+Slim cuts,pham_ss27,1.0,Narrower line and skinny jeans
+Slim cuts,fu_fw27,0.5,Narrowed trousers
+Slim cuts,www_fw26,1.0,Body-skimming fits
+Slim cuts,w_ss26,0.5,Skinny jeans
+One-shoulder and asymmetric,www_ss27,1.0,Named trend
+One-shoulder and asymmetric,cov_fw26,0.5,Asymmetric hems
