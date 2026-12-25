@@ -11,6 +11,7 @@ import json
 import numpy as np
 import pandas as pd
 
+import looks
 import model
 import swatches
 
@@ -49,6 +50,7 @@ def build():
     # "<\/" keeps any "</script>" inside the data from ending the script early.
     page = page.replace("{{DATA}}", json.dumps(data, ensure_ascii=False).replace("</", "<\\/"))
     page = page.replace("{{PATTERNS}}", swatches.defs([t["name"] for t in data["trends"]]))
+    page = page.replace("{{FIGURES}}", looks.symbols([t["name"] for t in data["trends"]]))
     page = page.replace("{{COUNT}}", str(len(data["trends"])))
     out = model.HERE / "site" / "index.html"
     out.parent.mkdir(exist_ok=True)

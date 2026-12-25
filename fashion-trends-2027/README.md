@@ -15,13 +15,13 @@ This rewrites `output/predictions.csv` and `output/top_trends.png`.
 
 ## The website
 
-`site/index.html` is an interactive version: a clothes rail where longer cloth means stronger evidence, with sliders to re-rank the trends yourself.
+`site/index.html` is an interactive lookbook: one illustrated look per trend, with its fabric, score and sources, and sliders to re-rank the trends yourself.
 
 ```bash
 python build_site.py --serve
 ```
 
-Python builds the whole page from the model's data. `swatches.py` draws the fabrics, `site_template.html` holds the layout and browser script, and `data/style_notes.csv` holds the descriptions and styling tips, which are suggestions and not evidence. Re-run it after changing any data or weights.
+Python builds the whole page from the model's data. `swatches.py` draws the fabrics, `looks.py` draws the figures that wear them, `site_template.html` holds the layout and browser script, and `data/style_notes.csv` holds the descriptions and styling tips, which are suggestions and not evidence. Re-run it after changing any data or weights.
 
 ## How the score works
 
