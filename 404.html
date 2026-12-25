@@ -2,9 +2,11 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>2027 trend rail</title>
+</head><body><p>That page isn't here. <a id="go" href="/">Open the 2027 trend rail</a></p>
 <script>
+// The first part of the address is the repo name, so this survives a rename.
+const home = "/" + location.pathname.split("/")[1] + "/fashion-trends-2027/site/";
+document.getElementById("go").href = home;
 // Send mistyped addresses to the site, unless the site itself is what's missing.
-const home = "/projects/fashion-trends-2027/site/";
 if (!location.pathname.startsWith(home)) location.replace(home);
-</script>
-</head><body><p>That page isn't here. <a href="/projects/fashion-trends-2027/site/">Open the 2027 trend rail</a></p></body></html>
+</script></body></html>
