@@ -1,0 +1,52 @@
+<style>
+[hidden]{display:none!important}
+.vh{background:#0a0a0a;color:#f5f3f2;padding-block:clamp(26px,4vw,56px)}.vh .in{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1fr);gap:20px 48px;align-items:end}.vh h1{font-size:clamp(46px,8.4vw,128px)}
+.sub{max-width:24em;margin:18px 0 clamp(24px,3vw,40px)}
+#cities{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px;background:var(--page)}
+#cities button{position:relative;height:clamp(300px,46vh,460px);overflow:hidden;background:linear-gradient(#dcd8d4,#bdb7b2);color:#0a0a0a}
+#cities svg{position:absolute;left:50%;top:14%;height:150%;transform:translateX(-50%);transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+#cities button:hover svg{transform:translateX(-50%) translateY(-10px)}
+#cities b{position:absolute;left:0;bottom:0;z-index:1;background:#0a0a0a;color:#f5f3f2;padding:9px 14px;font-weight:500}
+#cities [aria-pressed=true] b{background:var(--rose);color:#0a0a0a}
+#cities button:focus-visible{outline-offset:-4px;outline-color:#0a0a0a}
+.cy{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px clamp(28px,6vw,110px);align-items:end}
+.cy dl{display:grid;grid-template-columns:repeat(2,auto);gap:4px 36px;margin:0;justify-content:start}.cy dt{color:var(--soft);grid-row:2}.cy dd{margin:0;font-size:clamp(44px,5vw,76px);line-height:.95;letter-spacing:-.05em;font-weight:500}
+.tabs{display:flex;gap:0 24px;overflow-x:auto;border-bottom:1px solid var(--line);margin-bottom:26px;scrollbar-width:none}
+.tabs button{flex:none;min-height:48px;color:var(--soft);font-weight:500;border-bottom:3px solid transparent}.tabs [aria-pressed=true]{color:var(--ink);border-color:var(--pink)}.tabs button:focus-visible{outline-offset:-3px}
+.cmp{display:grid;grid-template-columns:7em minmax(0,1fr) 3.6em 6.4em;gap:0 16px;align-items:center;padding:13px 0;border-bottom:1px solid var(--hair)}
+.cmp .t{position:relative;height:22px;background:var(--hair)}.cmp .t i{display:block;height:100%;background:var(--ink);transition:width .35s}.cmp.top .t i{background:var(--pink)}
+.cmp .t u{position:absolute;top:-5px;bottom:-5px;width:3px;margin-left:-1.5px;background:var(--ink);box-shadow:0 0 0 2px var(--page)}
+.cmp .num{text-align:right}.cmp .big2{font-weight:600}.note{color:var(--soft);font-size:15px;margin-top:16px}
+.duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:36px clamp(20px,3vw,52px)}
+.pair{padding:10px 0;border-bottom:1px solid var(--hair)}.pair>span{display:flex;justify-content:space-between}.pair i{display:block;height:7px;margin-top:5px;background:var(--ink)}.pair i+i{background:var(--pink)}
+.key{display:flex;flex-wrap:wrap;gap:6px 22px;margin-bottom:22px;font-size:15px}.key span::before{content:"";display:inline-block;width:22px;height:7px;margin-right:8px;vertical-align:2px;background:var(--c)}
+.pre{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.vs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2.4vw,40px)}
+select{width:100%;font:600 clamp(18px,2.2vw,28px)/1.2 "Inter Tight","Helvetica Neue",Arial,sans-serif;letter-spacing:-.02em;height:58px;color:var(--ink);background:var(--page);border:0;border-bottom:2px solid var(--ink);border-radius:0;padding:0 4px}
+.vs .wall{height:clamp(300px,40vw,500px);margin:16px 0 20px}.vs .wall svg{display:block;width:100%;height:100%;padding:16px 0 10px}
+.vs h3{margin:24px 0 2px}.vs li b{font-weight:500}.vs .rows li{display:block}.vs .rows li small{display:block;text-align:left;color:var(--soft);font-size:15px}
+.both{background:var(--rose);color:#0a0a0a;padding:0 6px}
+#all .grp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3.4fr);gap:12px 40px;padding:24px 0;border-top:1px solid var(--line)}#all .grp h3{font-size:22px;letter-spacing:-.02em}
+#all button{display:grid;grid-template-columns:11em minmax(0,1fr) auto;gap:4px 18px;width:100%;padding:11px 0;border-bottom:1px solid var(--hair);line-height:1.3}#all li:last-child button{border:0}#all ul{list-style:none;margin:0;padding:0}#all button b{font-weight:600}#all button:hover b{text-decoration:underline}#all button span{color:var(--soft)}
+@media(max-width:820px){.vh .in,.cy{grid-template-columns:minmax(0,1fr)}#all .grp{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){#cities{display:flex;overflow-x:auto}#cities button{flex:0 0 58%}.cmp{grid-template-columns:minmax(0,1fr) 3.6em 5.6em;gap:6px 10px}.cmp .t{grid-column:1/4;grid-row:2}#all button{grid-template-columns:minmax(0,1fr) auto}#all button span:nth-child(2){grid-column:1/3;grid-row:2}}
+</style>
+<div id="v-weeks" hidden><main>
+<div id="cities" role="group" aria-label="Fashion weeks"></div>
+<div class="vh"><div class="in"><h1>Skirts rose in all five cities</h1><p class="say">Two seasons of 2026 shows, compared city by city and brand by brand.</p></div></div>
+<section class="band" style="padding-bottom:0"><div class="in"><div class="cy" id="city" aria-live="polite"></div></div></section>
+<section class="band"><div class="in"><h2>City by city</h2><p class="say sub">How much of each city's spring 2027 runway carried each idea.</p>
+<div class="tabs" id="ms" role="group" aria-label="What to compare"></div><div id="bars"></div>
+<p class="note">Bars show the share of womenswear looks. The upright mark is the same city a year earlier. T-Fashion counts, shows held August to October 2026.</p></div></section>
+<section class="band" style="padding-top:0"><div class="in"><h2>Winter to spring</h2><p class="say sub">What changed between the two 2026 seasons in the same cities.</p>
+<div class="key"><span style="--c:var(--ink)">Fall/Winter 2026, shown early 2026</span><span style="--c:var(--pink)">Spring/Summer 2027, shown August to October</span></div>
+<div class="duo" id="seas"></div></div></section>
+<section class="band" style="padding-top:0" id="versus"><div class="in"><h2>Brand vs brand</h2><p class="say sub">Pick any two labels and see what each one put on the runway.</p>
+<div class="pre" id="pre"></div><div class="vs"><div><label for="ba" class="note">First brand</label><select id="ba"></select><div id="ca"></div></div><div><label for="bb" class="note">Second brand</label><select id="bb"></select><div id="cb"></div></div></div>
+<p class="note">Highlighted trends were seen at both brands. The figure wears the brand's highest-ranked trend, not an actual runway look. This lists what the articles mentioned, so a missing trend doesn't mean the brand skipped it.</p></div></section>
+<section class="band" style="padding-top:0"><div class="in"><h2>Who got seen</h2><p class="say sub">Estimated media value for the spring 2027 shows, in millions of dollars.</p>
+<div class="duo"><div><h3>New York only, by Launchmetrics</h3><div id="mny"></div></div><div><h3>New York, London, Milan and Paris, by Lefty</h3><div id="mall"></div></div></div>
+<p class="note">Compare brands within a list, not across the two. Launchmetrics counts many channels, and Lefty's figures here count Instagram only.</p></div></section>
+<section class="band" style="padding-top:0" id="all"><div class="in"><h2>Every brand</h2><p class="say sub">Spring 2027 trends by label. Select one to load it into the comparison.</p><div id="dir"></div></div></section>
+<section class="band" style="border-top:1px solid var(--line)"><div class="in"><h2>Where it comes from</h2><div class="duo" style="margin-top:32px"><div><p>City percentages come from T-Fashion's counts of runway looks. Brand details come from published trend reports, including the ones behind the trend scores.</p><p style="margin-top:16px">Brands are listed in the city where they showed spring 2027. The Fall/Winter 2026 reports cover fewer brands, and none of them covered the Copenhagen labels here.</p><p style="margin-top:16px">This tab doesn't change the trend scores.</p></div><ul class="rows" id="wsrc"></ul></div></div></section>
+</main></div>

@@ -14,6 +14,7 @@ import pandas as pd
 import looks
 import model
 import swatches
+import weeks
 
 SIMS, SEED = 10_000, 2027
 
@@ -23,6 +24,13 @@ def site_data():
     f, runway = model.features(trends, sources, ev, search)
     _, ranks = model.simulate(f, runway, SIMS, SEED)
     low, high = np.percentile(ranks, [10, 90], axis=1).round().astype(int)
+    n = len(trends)
+    # How often each trend landed on each rank, as whole percentages.
+    spread = np.stack([(ranks == k).mean(axis=1) for k in range(1, n + 1)], axis=1) * 100
+    parts = {role: model.matrix(ev, sources, trends, role, key)
+             for role, key in (("runway", "publisher"), ("forecast", "publisher"), ("history", "source_id"))}
+    titles = sources.set_index("source_id")
+    label = {"history": lambda c: f"{titles.publisher[c]} {titles.season[c]}"}
     notes = pd.read_csv(model.HERE / "data" / "style_notes.csv", sep="|").set_index("trend")
     if set(notes.index) != set(trends.trend):
         raise ValueError(f"style_notes.csv mismatch: {set(notes.index) ^ set(trends.trend)}")
@@ -37,16 +45,26 @@ def site_data():
             "low": int(low[i]), "high": int(high[i]), "isNew": bool(f.at[r.trend, "history"] == 0),
             "ev": [{"p": x.publisher, "s": x.season, "n": x.note, "full": x.strength == 1, "u": x.url}
                    for x in e.itertuples()],
+            "parts": {role: m.loc[r.trend].tolist() for role, m in parts.items()},
+            "spread": [round(float(x), 1) for x in spread[i]],
             "terms": [[x.term, int(x.pct_growth)] for x in search[search.trend == r.trend].itertuples()],
         })
     src = [{"p": s.publisher, "t": s.title, "s": str(s.season), "u": s.url, "partial": s.access != "full page"}
            for s in sources.itertuples()]
-    return {"trends": items, "weights": model.WEIGHTS, "sources": src}
+    top = search.groupby("trend").pct_growth.median()
+    return {"trends": items, "weights": model.WEIGHTS, "sources": src,
+            "cols": {role: [label.get(role, str)(c) for c in m.columns] for role, m in parts.items()},
+            "topSearch": [top.idxmax(), float(top.max())],
+            "check": round(float(f.history.rank().corr(f.runway.rank())), 2),
+            "weeks": weeks.load(list(trends.trend), sources)}
 
 
 def build():
     data = site_data()
     page = (model.HERE / "site_template.html").read_text(encoding="utf-8")
+    for part in ("weeks", "math"):
+        page = page.replace("{{" + part.upper() + "}}", (model.HERE / "views" / f"{part}.html").read_text(encoding="utf-8"))
+    page = page.replace("{{VIEWJS}}", (model.HERE / "views" / "views.js").read_text(encoding="utf-8"))
     # "<\/" keeps any "</script>" inside the data from ending the script early.
     page = page.replace("{{DATA}}", json.dumps(data, ensure_ascii=False).replace("</", "<\\/"))
     page = page.replace("{{PATTERNS}}", swatches.defs([t["name"] for t in data["trends"]]))

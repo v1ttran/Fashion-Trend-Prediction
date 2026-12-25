@@ -21,7 +21,9 @@ This rewrites `output/predictions.csv` and `output/top_trends.png`.
 python build_site.py --serve
 ```
 
-Python builds the whole page from the model's data. `swatches.py` draws the fabrics, `looks.py` draws the figures that wear them, `site_template.html` holds the layout and browser script, and `data/style_notes.csv` holds the descriptions and styling tips, which are suggestions and not evidence. Re-run it after changing any data or weights.
+Python builds the whole page from the model's data. `swatches.py` draws the fabrics, `looks.py` draws the figures that wear them, `site_template.html` holds the layout and browser script, and `views/` holds the Fashion weeks and Math tabs, and `data/style_notes.csv` holds the descriptions and styling tips, which are suggestions and not evidence. Re-run it after changing any data or weights.
+
+The Fashion weeks tab uses `data/city_stats.csv` and `data/season_stats.csv` (T-Fashion runway counts), `data/media_value.csv` (Launchmetrics and Lefty) and `data/brands.csv` (what published reports said each label showed). `weeks.py` loads and checks them. They don't affect the trend scores, and a trend missing from a brand only means the reports used here didn't mention it.
 
 ## How the score works
 
