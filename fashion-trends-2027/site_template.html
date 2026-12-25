@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2027 trend rail</title>
+<meta name="claude:search" content="An interactive guide to 2027 fashion trends. Fabric swatches hang from a clothes rail, and longer cloth means stronger evidence. Visitors click a swatch to read about the trend, filter by type, and move sliders to re-rank the list. Lilac and aubergine fashion forecast website, trend report, lookbook.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Darker+Grotesque:wght@700;900&family=Instrument+Sans:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--wall:light-dark(#cbb5ec,#2a1238);--page:light-dark(#ffffff,#1b0b25);--ink:light-dark(#2a0f3a,#f3eafa);--soft:light-dark(#5c4569,#c6b3d3);--line:light-dark(#2a0f3a33,#f3eafa33);--track:light-dark(#eadff7,#3a2149);--moss:light-dark(#4f5a1f,#a9b860);--hot:light-dark(#d9480f,#ff8a4c);--rail:light-dark(#2a0f3a,#d9c7ea)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--page);color:var(--ink);font:16px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Darker Grotesque","Arial Narrow",sans-serif;font-weight:900;line-height:.95;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:clamp(38px,5vw,56px)}p{margin:0;max-width:62ch}a{color:inherit;text-underline-offset:3px}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+.in{max-width:1240px;margin:auto;padding-inline:max(16px,4vw)}
+.band{padding-block:clamp(44px,6vw,80px)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>{{PATTERNS}}
+<linearGradient id="fold" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity=".28"/><stop offset=".16" stop-color="#fff" stop-opacity=".16"/><stop offset=".34" stop-color="#000" stop-opacity=".12"/><stop offset=".55" stop-color="#fff" stop-opacity=".2"/><stop offset=".76" stop-color="#000" stop-opacity=".16"/><stop offset=".9" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#000" stop-opacity=".3"/></linearGradient></defs></svg>
+
+<style>
+header{background:var(--wall);padding-top:18px;overflow:hidden}
+nav{display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center;font-weight:600}
+nav a{padding:10px 0;text-decoration:none}nav a:hover{text-decoration:underline}nav b{margin-right:auto;font:900 26px/1 "Darker Grotesque",sans-serif}
+.top{display:grid;grid-template-columns:1.25fr 1fr;gap:16px 48px;align-items:end;padding-block:clamp(20px,3vw,40px) 22px}
+h1{font-size:clamp(46px,7.2vw,92px)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding-bottom:22px}
+.chips button{min-height:44px;padding:0 16px;border:1.5px solid var(--ink);background:none;border-radius:99px;font-weight:500}
+.chips [aria-pressed=true]{background:var(--ink);color:var(--wall)}
+.railbox{position:relative}
+.railbox::before{content:"";position:absolute;inset:14px 0 auto;height:9px;background:linear-gradient(#fff6,#0000 45%,#0005),var(--rail)}
+#rail{display:flex;gap:14px;overflow-x:auto;padding:0 max(16px,4vw,calc((100vw - 1240px)/2 + 4vw)) 26px;min-height:430px;align-items:flex-start;scrollbar-color:var(--ink) transparent;position:relative}
+.sw{flex:0 0 122px;border:0;background:none;padding:0 0 6px;text-align:left}
+.sw svg{display:block;width:100%;overflow:visible;transform-origin:50% 14px;transition:transform .35s}
+.sw:hover svg{transform:rotate(-1.6deg)}
+.sw strong{display:block;margin-top:10px;font-size:15px;line-height:1.2;font-weight:600}
+.sw span{font:900 30px/1 "Darker Grotesque",sans-serif}
+.sw[aria-pressed=true] strong{text-decoration:underline;text-decoration-thickness:3px;text-decoration-color:var(--hot);text-underline-offset:4px}
+@media(max-width:760px){.chips{flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding:4px 16px 18px}.chips button{flex:none}.top{grid-template-columns:minmax(0,1fr)}.sw{flex-basis:108px}#rail{gap:10px}}
+</style>
+<header>
+<div class="in"><nav aria-label="Page"><b>2027 trend rail</b><a href="#story">Trends</a><a href="#mix">Your ranking</a><a href="#how">How it works</a></nav>
+<div class="top"><h1 id="head">Purple leads the 2027 rail</h1>
+<p>{{COUNT}} trends, hung by how much published evidence backs each one. The longer the cloth, the stronger the case. Pick a swatch to see why.</p></div>
+<div class="chips" id="chips" role="group" aria-label="Filter by type"></div></div>
+<div class="railbox"><div id="rail" role="group" aria-label="Trend swatches"></div></div>
+</header>
+
+<style>
+#story .g{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,64px)}
+#cloth{width:100%;height:100%;min-height:340px;display:block}
+.pager{display:flex;gap:10px;align-items:center;margin-bottom:18px;color:var(--soft)}.pager span{margin-right:auto}
+.pager button,#reset{min-height:44px;padding:0 18px;border:1.5px solid var(--ink);background:none;color:var(--ink);border-radius:99px;font-weight:600}
+.pager button:hover,#reset:hover{background:var(--ink);color:var(--page)}
+.look{font-size:clamp(19px,2vw,23px);line-height:1.4;margin:14px 0 18px}
+h3{font-size:26px;margin:28px 0 10px}
+.sig{display:grid;grid-template-columns:9em minmax(0,1fr) 3em;gap:8px 12px;align-items:center}
+.bar{height:12px;background:var(--track)}.bar i{display:block;height:100%;background:var(--moss);transition:width .35s}
+.num{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.ev{list-style:none;margin:0;padding:0;columns:2;column-gap:32px}.ev li{break-inside:avoid;padding:8px 0;border-top:1px solid var(--line);line-height:1.35}
+.ev small{display:block;color:var(--soft);font-size:14px}
+@media(max-width:760px){#story .g{grid-template-columns:minmax(0,1fr)}#cloth{min-height:0;height:190px}.ev{columns:1}}
+</style>
+<main>
+<section class="band" id="story"><div class="in g">
+<svg id="cloth" aria-hidden="true"></svg>
+<div><div class="pager"><span id="pos"></span><button id="prev">Previous</button><button id="next">Next</button></div><div id="detail" aria-live="polite"></div></div>
+</div></section>
+
+<style>
+#mix{background:var(--wall)}
+#mix .g{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:32px clamp(28px,5vw,72px);margin-top:28px;align-items:start}
+#mix label{display:flex;justify-content:space-between;font-weight:600}
+#mix .f{margin-bottom:16px}#mix .f small{display:block;font-size:14px;color:var(--ink);opacity:.85}
+input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--ink);cursor:pointer}
+#list{list-style:none;margin:0;padding:0;columns:2;column-gap:36px}
+#list li{break-inside:avoid}
+#list button{display:grid;grid-template-columns:1.7em minmax(0,1fr) 2em;gap:2px 8px;width:100%;padding:7px 0;border:0;background:none;text-align:left;min-height:44px;line-height:1.25}
+#list button:hover b{text-decoration:underline}#list b{font-weight:500}
+#list svg{grid-column:2/4;width:100%;height:10px;display:block}
+@media(max-width:900px){#mix .g{grid-template-columns:minmax(0,1fr)}}@media(max-width:560px){#list{columns:1}}
+</style>
+<section class="band" id="mix"><div class="in"><h2>Decide what counts</h2>
+<p style="margin-top:12px">Trust the runway, or trust what people search for? Move a slider and the whole rail re-hangs.</p>
+<div class="g"><div><div id="sliders"></div><button id="reset">Reset weights</button></div><ol id="list"></ol></div></div></section>
+
+<style>
+#how .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:28px clamp(28px,5vw,72px);margin-top:24px}
+#how p+p{margin-top:14px}#src{margin:0;padding:0;list-style:none}#src li{padding:9px 0;border-top:1px solid var(--line);line-height:1.35}#src small{color:var(--soft);font-size:14px;display:block}
+footer{background:light-dark(#2a0f3a,#12061a);color:#f3eafa;padding-block:32px}
+</style>
+<section class="band" id="how"><div class="in"><h2>A score is not a promise</h2>
+<div class="g"><div>
+<p>Each trend is scored from 0 to 100 on four signals: spring runway reports, professional forecasts, Pinterest search growth, and whether it was already showing up in 2026.</p>
+<p>A source counts fully when it names the trend and half when it only mentions it. The weights are judgment calls, and nothing here has been tested against real 2027 sales or street style.</p>
+<p>Colors have a head start, because WGSN x Coloro and Pantone only forecast colors. Pinterest published a limited set of search terms, so a trend with none scores zero on search.</p>
+<p>The rank range on each trend covers the middle 80% of 10,000 simulations that vary the weights and publishers. It uses the starting weights, not your sliders. The styling tips are suggestions, not part of the evidence.</p></div>
+<div><h3 style="margin-top:0">Sources</h3><ul id="src"></ul></div></div></div></section>
+</main>
+<footer><div class="in"><p>Made for fun with Python. Evidence collected 25 December 2026. <a href="https://github.com/v1ttran/projects/tree/main/fashion-trends-2027">See the code on GitHub</a></p></div></footer>
+
+<script>
+{
+const D={{DATA}},$=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`);
+const NAME={runway:["Runway","Six publishers on Spring/Summer 2027"],forecast:["Forecasters","FashionUnited, WGSN x Coloro, Pantone"],search:["Search growth","Pinterest searches, year over year"],history:["2026 carryover","Already in last year's reports"]};
+const KEYS=Object.keys(D.weights),START=Object.fromEntries(KEYS.map(k=>[k,Math.round(D.weights[k]*100)]));
+let w={...START},cat="All",sel=null;
+// Rounds halves to even, the way Python prints the same scores.
+const r0=x=>{const f=Math.floor(x),d=x-f;return Math.abs(d-.5)<1e-6?f+f%2:Math.round(x)};
+const total=()=>KEYS.reduce((a,k)=>a+w[k],0);
+const ranked=()=>{const t=total();return D.trends.map(d=>({...d,score:t?100*KEYS.reduce((a,k)=>a+d.sig[k]*w[k],0)/t:0})).sort((a,b)=>+(b.score-a.score).toFixed(6)||(a.name<b.name?-1:1)).map((d,i)=>({...d,rank:i+1}))};
+const zig=(W,H,y0,n)=>{let p=`M0 ${y0}H${W}V${H-7}`;const s=W/n;for(let i=0;i<n;i++)p+=`L${W-s*(i+.5)} ${H}L${W-s*(i+1)} ${H-7}`;return p+"Z"};
+const strips=(W,H,y0)=>{let p=`M0 ${y0}H${W}V${H*.55}`;for(let x=W;x>0;x-=9)p+=`V${H-(x*7%17)}h-6V${H*.55}h-3`;return p+"Z"};
+const cut=(d,W,H,y)=>d.name.startsWith("Fringe")?strips(W,H,y):zig(W,H,y,Math.round(W/12));
+const swatch=(d,W,H)=>{const p=cut(d,W,H,26),c=x=>`<path d="M${x-5} 12q5 -9 10 0v7h-10z" fill="none" stroke="var(--rail)" stroke-width="2.5"/><rect x="${x-8}" y="18" width="16" height="13" rx="2" fill="#e9e4ee" stroke="#2a0f3a" stroke-width="1.5"/>`;
+return`<path d="${p}" fill="#2a0f3a" opacity=".22" transform="translate(7 8)"/><path d="${p}" fill="url(#p${d.id})"/><path d="${p}" fill="url(#fold)"/>${c(W*.2)}${c(W*.8)}`};
+const shown=l=>cat==="All"?l:l.filter(d=>d.cat===cat);
+function drawRail(l){const R=$("rail"),old={};for(const b of R.children)old[b.dataset.id]=b.getBoundingClientRect().left;
+ const W=innerWidth<=760?108:122,focus=R.contains(document.activeElement)?document.activeElement.dataset.id:null;
+ R.innerHTML=shown(l).map(d=>{const H=Math.round(70+Math.min(d.score,100)*3.7);return`<button class="sw" data-id="${d.id}" aria-pressed="${d.id===sel}" aria-label="${esc(d.name)}, score ${r0(d.score)}"><svg height="${H}" viewBox="0 0 ${W} ${H}">${swatch(d,W,H)}</svg><strong>${esc(d.name)}</strong><span>${r0(d.score)}</span></button>`}).join("");
+ const still=matchMedia("(prefers-reduced-motion:reduce)").matches;
+ for(const b of R.children){if(b.dataset.id===focus)b.focus({preventScroll:true});const o=old[b.dataset.id];if(o===undefined||still)continue;const dx=o-b.getBoundingClientRect().left;if(Math.abs(dx)>1)b.animate([{transform:`translateX(${dx}px)`},{transform:"none"}],{duration:380,easing:"cubic-bezier(.2,.8,.2,1)"})}}
+function drawCloth(d){const s=$("cloth"),W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;s.setAttribute("viewBox",`0 0 ${W} ${H}`);const big=W>300?1.7:1.3,p=cut(d,W/big,(H-6)/big,0);s.innerHTML=`<g transform="scale(${big})"><path d="${p}" fill="url(#p${d.id})"/><path d="${p}" fill="url(#fold)"/></g>`}
+function drawDetail(l){const v=shown(l),d=l.find(x=>x.id===sel),i=v.findIndex(x=>x.id===sel);
+ $("pos").textContent=`Ranked ${d.rank} of ${l.length}`;$("prev").disabled=$("next").disabled=v.length<2;
+ $("detail").innerHTML=`<h2>${esc(d.name)}</h2><p class="look">${esc(d.look)}</p><p><b>How to wear it:</b> ${esc(d.wear)}</p>
+<h3>Scores ${r0(d.score)} out of 100</h3><div class="sig">${KEYS.map(k=>`<span>${NAME[k][0]}</span><div class="bar"><i style="width:${d.sig[k]*100}%"></i></div><span class="num">${r0(d.sig[k]*100)}</span>`).join("")}</div>
+<p style="margin-top:12px;color:var(--soft)">${d.low===d.high?`Landed at ${d.low}`:`Usually lands between ${d.low} and ${d.high}`} in the simulations. ${d.isNew?"Not in the 2026 reports, so it counts as new.":"Already in the 2026 reports."}</p>
+${d.terms.length?`<h3>What people search for</h3><ul class="ev">${d.terms.map(t=>`<li>${esc(t[0])} <b>+${t[1]}%</b></li>`).join("")}</ul>`:""}
+${d.ev.length?`<h3>Who is talking about it</h3><ul class="ev">${d.ev.map(e=>`<li><a href="${esc(e.u)}">${esc(e.p)}</a><small>${esc(e.n)} (${esc(e.s)}${e.full?"":", mention"})</small></li>`).join("")}</ul>`:""}`;
+ drawCloth(d)}
+function drawList(l){$("list").innerHTML=l.map(d=>`<li><button data-id="${d.id}"><span class="num" style="text-align:left">${d.rank}</span><b>${esc(d.name)}</b><span class="num">${r0(d.score)}</span><svg aria-hidden="true"><rect width="100%" height="10" fill="var(--ink)" opacity=".12"/><rect width="${d.score}%" height="10" fill="url(#p${d.id})"/></svg></button></li>`).join("")}
+function draw(){const l=ranked();if(sel===null)sel=l[0].id;const t=total();
+ $("head").textContent=t?`${l[0].name} ${/s$/.test(l[0].name)||/ and /.test(l[0].name)?"lead":"leads"} the 2027 rail`:"Give at least one signal some weight";
+ for(const b of $("chips").children)b.setAttribute("aria-pressed",b.textContent===cat);
+ for(const k of KEYS){$("w-"+k).value=w[k];$("o-"+k).textContent=t?r0(w[k]*100/t)+"%":"0%"}
+ drawRail(l);drawDetail(l);drawList(l)}
+const pick=id=>{sel=+id;const l=ranked(),d=l.find(x=>x.id===sel);if(cat!=="All"&&d.cat!==cat)cat="All";draw()};
+$("chips").innerHTML=["All",...new Set(D.trends.map(d=>d.cat).sort())].map(c=>`<button>${esc(c)}</button>`).join("");
+$("sliders").innerHTML=KEYS.map(k=>`<div class="f"><label for="w-${k}">${NAME[k][0]}<output id="o-${k}" for="w-${k}"></output></label><small>${NAME[k][1]}</small><input type="range" id="w-${k}" min="0" max="100" step="5"></div>`).join("");
+$("src").innerHTML=D.sources.map(s=>`<li><a href="${esc(s.u)}">${esc(s.p)}: ${esc(s.t)}</a>${s.partial?"<small>Read as an excerpt</small>":""}</li>`).join("");
+$("chips").onclick=e=>{const b=e.target.closest("button");if(!b)return;cat=b.textContent;const v=shown(ranked());if(!v.some(d=>d.id===sel))sel=v[0].id;draw();$("rail").scrollLeft=0};
+$("rail").onclick=$("list").onclick=e=>{const b=e.target.closest("[data-id]");if(!b)return;pick(b.dataset.id);$("story").scrollIntoView()};
+const step=n=>{const v=shown(ranked()),i=v.findIndex(d=>d.id===sel);sel=v[(i+n+v.length)%v.length].id;draw();const R=$("rail"),b=R.querySelector("[aria-pressed=true]");R.scrollLeft=b.offsetLeft-R.clientWidth/2+61};
+$("prev").onclick=()=>step(-1);$("next").onclick=()=>step(1);
+$("sliders").oninput=e=>{w[e.target.id.slice(2)]=+e.target.value;draw()};
+$("reset").onclick=()=>{w={...START};draw()};
+const start=s=>{if(s?.w&&KEYS.every(k=>k in s.w)){w=s.w;cat=s.cat;sel=s.sel}draw()};
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({w,cat,sel}));
+hot?.ready?hot.ready(start):start(hot?.data);
+const ro=new ResizeObserver(()=>{const d=D.trends.find(x=>x.id===sel);if(d)drawCloth(d)});ro.observe($("cloth"));
+}
+</script></body></html>

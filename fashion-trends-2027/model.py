@@ -44,7 +44,7 @@ def features(trends, sources, ev, search):
     growth = np.log1p(search.groupby("trend").pct_growth.median() / 100)
     f = pd.DataFrame({
         "runway": runway.mean(axis=1),
-        # Max, because WGSN and Pantone only forecast colours.
+        # Max, because WGSN and Pantone only forecast colors.
         "forecast": matrix(ev, sources, trends, "forecast", "publisher").max(axis=1),
         "search": (growth / growth.max()).reindex(trends.trend).fillna(0.0),
         "history": history.mean(axis=1),

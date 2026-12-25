@@ -13,6 +13,16 @@ python model.py
 
 This rewrites `output/predictions.csv` and `output/top_trends.png`.
 
+## The website
+
+`site/index.html` is an interactive version: a clothes rail where longer cloth means stronger evidence, with sliders to re-rank the trends yourself.
+
+```bash
+python build_site.py --serve
+```
+
+Python builds the whole page from the model's data. `swatches.py` draws the fabrics, `site_template.html` holds the layout and browser script, and `data/style_notes.csv` holds the descriptions and styling tips, which are suggestions and not evidence. Re-run it after changing any data or weights.
+
 ## How the score works
 
 Each trend gets four signals from 0 to 1, combined into a score from 0 to 100.
@@ -32,7 +42,7 @@ The model then runs 10,000 simulations that vary the weights and resample the ru
 
 - This is a scoring model, not a trained one. The weights and the 1 / 0.5 coding are judgment calls.
 - It has not been tested against real 2027 outcomes, sales or wear data.
-- Colours have an advantage, because WGSN and Pantone only forecast colours.
+- Colors have an advantage, because WGSN and Pantone only forecast colors.
 - Pinterest published numbers for a limited set of terms. A trend with no listed term scores 0 on search, even if people do search for it. Nail, hair, makeup and tattoo terms were left out.
 - L'Officiel, Essence, WGSN and Pantone were read as excerpts, so their coverage may be undercounted. See `access` in `data/sources.csv`.
 - The sources are mostly English-language and focus on womenswear.

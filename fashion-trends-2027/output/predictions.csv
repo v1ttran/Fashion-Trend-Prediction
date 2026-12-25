@@ -1,16 +1,16 @@
 rank,trend,category,runway,forecast,search,history,score,score_low,score_high,rank_low,rank_high,top10_share,status
-1,Purple,Colour,0.333,1.0,1.0,0.5,62.5,49.372,74.622,1,6,0.967,carryover
+1,Purple,Color,0.333,1.0,1.0,0.5,62.5,49.372,74.622,1,6,0.967,carryover
 2,Statement skirts,Silhouette,0.833,0.5,0.0,0.625,56.875,44.232,69.493,1,7,0.981,carryover
-3,Olive and moss green,Colour,0.5,1.0,0.484,0.25,55.922,44.175,67.762,1,8,0.948,carryover
+3,Olive and moss green,Color,0.5,1.0,0.484,0.25,55.922,44.175,67.762,1,8,0.948,carryover
 4,Plaid and checks,Print,0.417,1.0,0.371,0.5,53.676,41.266,66.323,2,9,0.945,carryover
 5,Soft tailoring and skirt suits,Silhouette,0.333,1.0,0.0,1.0,50.0,35.844,64.193,2,11,0.893,carryover
 6,Beading and embellishment,Detail,0.583,0.5,0.0,0.75,47.5,34.922,60.479,2,12,0.829,carryover
-7,Bold brights,Colour,0.417,1.0,0.0,0.5,46.25,31.927,60.294,3,14,0.769,carryover
-8,"Blue: ice, aqua, cobalt",Colour,0.333,1.0,0.0,0.25,38.75,25.773,51.861,7,19,0.475,carryover
+7,Bold brights,Color,0.417,1.0,0.0,0.5,46.25,31.927,60.294,3,14,0.769,carryover
+8,"Blue: ice, aqua, cobalt",Color,0.333,1.0,0.0,0.25,38.75,25.773,51.861,7,19,0.475,carryover
 9,Satin by day,Fabric,0.333,1.0,0.0,0.25,38.75,26.043,51.938,6,18,0.463,carryover
-10,Gold and metallics,Colour,0.583,0.5,0.0,0.125,38.125,27.871,49.131,7,16,0.382,carryover
+10,Gold and metallics,Color,0.583,0.5,0.0,0.125,38.125,27.871,49.131,7,16,0.382,carryover
 11,Sheer layers,Fabric,0.667,0.0,0.0,0.5,37.5,25.458,50.262,5,21,0.413,carryover
-12,Candyfloss pink,Colour,0.333,1.0,0.0,0.125,36.875,24.087,50.624,7,20,0.386,carryover
+12,Candyfloss pink,Color,0.333,1.0,0.0,0.125,36.875,24.087,50.624,7,20,0.386,carryover
 13,Glossy vinyl and plastic,Fabric,0.5,0.5,0.0,0.25,36.25,23.548,50.075,7,20,0.31,carryover
 14,Bra tops,Garment,0.667,0.0,0.0,0.375,35.625,21.825,50.362,5,23,0.343,carryover
 15,Clashing prints,Print,0.333,0.5,0.331,0.25,35.373,26.404,44.591,8,19,0.276,carryover
@@ -20,7 +20,7 @@ rank,trend,category,runway,forecast,search,history,score,score_low,score_high,ra
 19,Animal print,Print,0.333,0.5,0.0,0.125,26.875,15.333,39.79,13,25,0.031,carryover
 20,Dressy denim,Fabric,0.333,0.5,0.0,0.0,25.0,13.03,38.024,13,27,0.046,new
 21,Fringe and tassels,Detail,0.417,0.0,0.0,0.375,24.375,12.919,37.181,13,26,0.055,carryover
-22,Pastels,Colour,0.25,0.5,0.0,0.125,23.125,13.29,33.734,14,27,0.029,carryover
+22,Pastels,Color,0.25,0.5,0.0,0.125,23.125,13.29,33.734,14,27,0.029,carryover
 23,Slim cuts,Silhouette,0.167,0.5,0.0,0.375,23.125,12.87,33.482,14,27,0.028,carryover
 24,Polished leather,Fabric,0.167,0.5,0.0,0.25,21.25,11.236,31.765,18,27,0.004,carryover
 25,2010s going-out looks,Aesthetic,0.083,0.0,0.779,0.0,19.321,10.216,28.968,16,28,0.026,new
